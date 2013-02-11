@@ -1,3 +1,8 @@
+This page describes the typical scheduling of the scripts in NAS4free
+
+Extract of NAS4Free config file
+===============================
+
        <cron>
           <job>
              <enable/>
