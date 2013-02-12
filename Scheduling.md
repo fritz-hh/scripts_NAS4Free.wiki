@@ -1,5 +1,50 @@
 This page describes the typical scheduling of the scripts in NAS4free
 
+Overview
+========
+
+<table>
+  <tr>
+    <th>Script name</th><th>Args</th><th>At NAS startup</th><th>Hourly</th><th>M</th><th>T</th><th>W</th><th>T</th><th>F</th><th>S</th><th>Comments</th>
+  </tr>
+  <tr>
+    <td>manageAcpi.sh</td><td>-a 11:50,12:10 -c 22:00,7:00,5 -n 7:00,22:00,3, 600,192.168.1.102</td><td>X (endless)</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Make the NAS sleep when it is not in use. Ensure that it does not go to sleep around noon to allow admin tasks</td>
+  </tr>
+  <tr>
+    <td>checkPools.sh</td><td></td><td></td><td>X</td><td></td><td></td><td></td><td></td><td></td><td></td><td>Check the health of the pools</td>
+  </tr>
+  <tr>
+    <td>checkTemps.sh</td><td>55 40</td><td></td><td>X</td><td></td><td></td><td></td><td></td><td></td><td></td><td>Monitor temperature of CPUs and HDDs</td>
+  </tr>
+  <tr>
+    <td>checkSpace.sh</td><td>-f tank</td><td></td><td>X</td><td></td><td></td><td></td><td></td><td></td><td></td><td>Check remaining disk space in pool tank</td>
+  </tr>
+  <tr>
+    <td>manageSnapshots.sh</td><td>-k tank</td><td></td><td>X</td><td></td><td></td><td></td><td></td><td></td><td></td><td>Create snapshots in tank (superfluous snapshots not deleted to avoid interference with backup script)</td>
+  </tr>
+  <tr>
+    <td>manageSnapshots.sh</td><td>-n tank</td><td></td><td></td><td>X</td><td></td><td></td><td></td><td></td><td></td><td>Delete superfluous snapshot in tank</td>
+  </tr>
+  <tr>
+    <td>backupData.sh</td><td>tank tank_backup 10</td><td></td><td></td><td></td><td>X</td><td></td><td></td><td></td><td></td><td>Backup everything</td>
+  </tr>
+  <tr>
+    <td>manageSnapshots.sh</td><td>-n -w 26 -m -1 tank_backup</td><td></td><td></td><td></td><td></td><td>X</td><td></td><td></td><td></td><td>Delete superfluous snapshot in tank_backup</td>
+  </tr>
+  <tr>
+    <td>checkSpace.sh</td><td>-f tank_backup</td><td></td><td></td><td></td><td></td><td></td><td>X</td><td></td><td></td><td>Check remaining disk space in pool tank_backup</td>
+  </tr>
+  <tr>
+    <td>scrubPools.sh</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>X</td><td></td><td>Scrub the ZFS pools to find inconsistencies</td>
+  </tr>
+  <tr>
+    <td>acpiStats.sh</td><td>-p 50000,2400,1000</td><td></td><td></td><td></td><td></td><td></td><td></td><td>X</td><td></td><td>Computes the ACPI statistics for the NAS</td>
+  </tr>
+  <tr>
+    <td>reportFromLogs.sh</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>X</td><td></td>
+  </tr>
+</table>
+
 Extract of NAS4Free config file
 ===============================
 
@@ -75,7 +120,7 @@ Extract of NAS4Free config file
           <job>
              <enable/>
              <uuid>f3ae2fb7-40c0-4a80-b484-3043d15e65ba</uuid>
-             <desc>Backup everything except tank/pcs_images</desc>
+             <desc>Backup everything</desc>
              <minute>5</minute>
              <hour>12</hour>
              <day/>
@@ -87,7 +132,7 @@ Extract of NAS4Free config file
              <all_months>1</all_months>
              <all_weekdays>0</all_weekdays>
              <who>root</who>
-             <command>/mnt/tank/nas_scripts/scripts_released/backupData.sh tank/data_common,tank/data_user1,tank/data_user2,tank/nas_scripts tank_backup 10</command>
+             <command>/mnt/tank/nas_scripts/scripts_released/backupData.sh tank tank_backup 10</command>
           </job>
           <job>
              <enable/>
