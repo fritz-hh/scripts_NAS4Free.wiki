@@ -26,7 +26,7 @@ Overview
     <td>manageSnapshots.sh</td><td>-n tank</td><td></td><td></td><td>X</td><td></td><td></td><td></td><td></td><td></td><td>Delete superfluous snapshot in tank</td>
   </tr>
   <tr>
-    <td>backupData.sh</td><td>tank tank_backup 10</td><td></td><td></td><td></td><td>X</td><td></td><td></td><td></td><td></td><td>Backup everything</td>
+    <td>backupData.sh</td><td>tank tank_backup</td><td></td><td></td><td></td><td>X</td><td></td><td></td><td></td><td></td><td>Backup everything</td>
   </tr>
   <tr>
     <td>manageSnapshots.sh</td><td>-n -w 26 -m -1 tank_backup</td><td></td><td></td><td></td><td></td><td>X</td><td></td><td></td><td></td><td>Delete superfluous snapshot in tank_backup</td>
@@ -132,7 +132,7 @@ Extract of NAS4Free config file
              <all_months>1</all_months>
              <all_weekdays>0</all_weekdays>
              <who>root</who>
-             <command>/mnt/tank/nas_scripts/scripts_released/backupData.sh tank tank_backup 10</command>
+             <command>/mnt/tank/nas_scripts/scripts_released/backupData.sh tank tank_backup</command>
           </job>
           <job>
              <enable/>
