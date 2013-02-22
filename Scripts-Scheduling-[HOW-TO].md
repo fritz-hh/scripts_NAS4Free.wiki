@@ -3,7 +3,7 @@ This page is aimed at describing how to schedule the scripts for a typical NAS4F
 Setup
 =====
 
-This section describes the setup of a typical NAS4Free installation on which the scripts can be used:
+This section describes a typical NAS4Free setup on which the scripts can be used:
 (This is only example. The scripts are pretty versatile and can be used on nearly any setup)
 
 - Data storage: 2 ZFS pools:
