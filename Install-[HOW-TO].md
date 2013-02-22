@@ -6,7 +6,7 @@
 - Unzip the archive
 - Make sure that each respective script has the execute flags set 
 - Create a temporary folder
-    - this folder is used by the scripts to store some temporary file required during their processing 
+    - this folder is used by the scripts to store some temporary file required during processing 
     - You can create the folder in any persistent folder of your NAS (In case you use the embedded version of NAS4Free, the folder should be located on one of your data disks)
     - the easiest solution is to create a sub-folder called "tmp" in your script folder
 - Create a log folder (You can create the folder in any persistent folder of your NAS)
