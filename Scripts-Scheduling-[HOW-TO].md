@@ -27,9 +27,6 @@ Scripts run at hourly (resp. always in an endless loop)
     <th>Script name</th><th>Arguments</th><th>At NAS startup</th><th>Hourly</th><th>Goal</th>
   </tr>
   <tr>
-    <td>manageAcpi.sh</td><td>-a 11:50,12:10 -c 22:00,7:00,5 -n 7:00,22:00,3,600,192.168.1.102+192.168.1.103</td><td>X (endless)</td><td></td><td>Make the NAS sleep when it is not in use. Ensure that it does not go to sleep around noon to allow admin tasks</td>
-  </tr>
-  <tr>
     <td>checkPools.sh</td><td></td><td></td><td>X</td><td>Check the health of the pools</td>
   </tr>
   <tr>
