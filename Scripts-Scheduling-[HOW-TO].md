@@ -3,16 +3,20 @@ This page is aimed at describing how to schedule the scripts for a tipical NAS4F
 Setup
 =====
 
-This section describes the setup of a tipical NAS4Free installation on which the scripts are used:
+This section describes the setup of a typical NAS4Free installation on which the scripts are used:
+(For example only, the scripts are usable on nearly any setup)
 
 - NAS with a Motherboard supporting (required for manageACPI.sh)
     - Wake on LAN from Magic paket
     - Sleep (Suspend to RAM - also called ACPI-S3)
     - Soft-OFF (also called ACPI-S5)
 - 2 ZFS pools:
-    - 1 data pool
-        - fff 
-    - 1 pool for backups of the data pool
+    - 1 data pool called "tank"
+        - 1 ZFS filesyste, called "data_user1"
+        - 1 ZFS filesyste, called "data_user2"
+        - 1 ZFS filesyste, called "data_common"
+        - 1 ZFS filesystem, called "nas_scripts" (containing the scripts, log folder... Note that the script can also be used in any other filesystem)
+    - 1 pool called "tank_backup" and aimed at holding backups of "tank" (This pool does not need to contain any filesystem prior the first script run)
 
 Overview
 ========
