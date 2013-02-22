@@ -1,7 +1,23 @@
-This page describes the typical scheduling of the scripts in NAS4free
+This page is aimed at describing how to schedule the scripts for a tipical NAS4Free setup
+
+Setup
+=====
+
+This section describes the setup of a tipical NAS4Free installation on which the scripts are used:
+
+- NAS with a Motherboard supporting (required for manageACPI.sh)
+    - Wake on LAN from Magic paket
+    - Sleep (Suspend to RAM - also called ACPI-S3)
+    - Soft-OFF (also called ACPI-S5)
+- 2 ZFS pools:
+    - 1 data pool
+        - fff 
+    - 1 pool for backups of the data pool
 
 Overview
 ========
+
+M=Monday, T=Tuesday, W=Wednesday, T=Thursday, F=Friday, S=Saturday
 
 <table>
   <tr>
