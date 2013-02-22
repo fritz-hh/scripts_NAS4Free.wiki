@@ -18,8 +18,8 @@ This section describes the setup of a typical NAS4Free installation on which the
         - 1 ZFS filesystem, called "nas_scripts" (containing the scripts, log folder... Note that the script can also be used in any other filesystem)
     - 1 pool called "tank_backup" and aimed at holding backups of "tank" (This pool does not need to contain any filesystem prior the first script run)
 
-Overview
-========
+Scheduling strategy
+===================
 
 Scripts run at least once a day
 -------------------------------
@@ -76,6 +76,11 @@ M=Monday, T=Tuesday, W=Wednesday, T=Thursday, F=Friday, S=Saturday
     <td>reportFromLogs.sh</td><td></td><td></td><td></td><td></td><td></td><td></td><td>X</td><td></td>
   </tr>
 </table>
+
+How to create the cron jobs in NAS4Free
+=======================================
+
+TODO
 
 Extract of NAS4Free config file
 ===============================
