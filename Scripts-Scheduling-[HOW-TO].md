@@ -1,10 +1,10 @@
-This page is aimed at describing how to schedule the scripts for a tipical NAS4Free setup
+This page is aimed at describing how to schedule the scripts for a typical NAS4Free setup
 
 Setup
 =====
 
-This section describes the setup of a typical NAS4Free installation on which the scripts are used:
-(For example only, the scripts are usable on nearly any setup)
+This section describes the setup of a typical NAS4Free installation on which the scripts can be used:
+(This is only example. The scripts are pretty versatile and can be used on nearly any setup)
 
 - NAS with a Motherboard supporting (required for manageACPI.sh)
     - Wake on LAN from Magic paket
