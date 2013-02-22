@@ -18,5 +18,5 @@
     - Specify the path to the tmp folder
     - The email address used by the script to send notification
     - The email address of the NAS administration that should receive the notification
-- In order to run the scripts automatically on a regular basis, following this tutorial: https://github.com/fritz-hh/scripts_NAS4Free/wiki/Scheduling
+- In order to run the scripts automatically on a regular basis, following this tutorial: https://github.com/fritz-hh/scripts_NAS4Free/wiki/Scripts-Scheduling-%5BHOW-TO%5D
 - That's all. Enjoy the scripts!
