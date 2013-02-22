@@ -1,0 +1,22 @@
+- Download the release version of the scripts here: https://github.com/fritz-hh/scripts_NAS4Free/tags
+    - It is recommanded NOT to download the latest status of the source code accessible here (https://github.com/fritz-hh/scripts_NAS4Free), but rather the released versions
+    - It is recommanded NOT to use the beta versions and release candidates (rc) in a productive environment
+- Copy the zip (or tar.gz) archive in any folder of your NAS
+    - You can create the folder in any persistent folder of your NAS (In case you use the embedded version of NAS4Free, the folder should be located on one of your data disks)
+- Unzip the archive
+- Make sure that each respective script has the execute flags set 
+- Create a temporary folder
+    - this folder is used by the scripts to store some temporary file required during their processing 
+    - You can create the folder in any persistent folder of your NAS (In case you use the embedded version of NAS4Free, the folder should be located on one of your data disks)
+    - the easiest solution is to create a sub-folder called "tmp" in your script folder
+- Create a log folder (You can create the folder in any persistent folder of your NAS)
+    - It will contains information, warning and error messages
+    - You can create the folder in any persistent folder of your NAS (In case you use the embedded version of NAS4Free, the folder should be located on one of your data disks)
+    - the easiest solution is to create a sub-folder called "log" in your script folder
+- Update the config.sh file in order to:
+    - Specify the path to the log folder
+    - Specify the path to the tmp folder
+    - The email address used by the script to send notification
+    - The email address of the NAS administration that should receive the notification
+- In order to run the scripts automatically on a regular basis, following this tutorial: https://github.com/fritz-hh/scripts_NAS4Free/wiki/Scheduling
+- That's all. Enjoy the scripts!
