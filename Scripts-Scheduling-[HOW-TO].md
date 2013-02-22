@@ -21,6 +21,9 @@ This section describes the setup of a typical NAS4Free installation on which the
 Overview
 ========
 
+Scripts run at least once a day
+-------------------------------
+
 <table>
   <tr>
     <th>Script name</th><th>Arguments</th><th>At NAS startup</th><th>Hourly</th><th>Comments</th>
@@ -41,6 +44,9 @@ Overview
     <td>manageSnapshots.sh</td><td>-k tank</td><td></td><td>X</td><td>Create snapshots in tank (superfluous snapshots not deleted to avoid interference with backup script)</td>
   </tr>
 </table>
+
+Scripts run once a week
+-------------------------------
 
 M=Monday, T=Tuesday, W=Wednesday, T=Thursday, F=Friday, S=Saturday
 
