@@ -18,6 +18,7 @@ This section describes the setup of a typical NAS4Free installation on which the
         - 1 ZFS filesystem, called "nas_scripts" (containing the scripts, log folder... Note that the script can also be used in any other filesystem)
     - 1 pool called "tank_backup" and aimed at holding backups of "tank" (This pool does not need to contain any filesystem prior the first script run)
 
+
 - Devices potentially accessing the NAS: (information needed for manageACPI.sh)
     - device 1 (e.g. PC) with static IP address: 192.168.1.102
     - device 2 with static IP address: 192.168.1.103
