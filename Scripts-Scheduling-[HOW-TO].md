@@ -10,13 +10,16 @@ This section describes the setup of a typical NAS4Free installation on which the
     - Wake on LAN from Magic paket
     - Sleep (Suspend to RAM - also called ACPI-S3)
     - Soft-OFF (also called ACPI-S5)
-- 2 ZFS pools:
+- Data storage: 2 ZFS pools:
     - 1 data pool called "tank"
         - 1 ZFS filesyste, called "data_user1"
         - 1 ZFS filesyste, called "data_user2"
         - 1 ZFS filesyste, called "data_common"
         - 1 ZFS filesystem, called "nas_scripts" (containing the scripts, log folder... Note that the script can also be used in any other filesystem)
     - 1 pool called "tank_backup" and aimed at holding backups of "tank" (This pool does not need to contain any filesystem prior the first script run)
+- Devices potentially accessing the NAS: (information needed for manageACPI.sh)
+    - device 1 (e.g. PC) with static IP address: 192.168.1.102
+    - device 2 with static IP address: 192.168.1.103
 
 Scheduling strategy
 ===================
