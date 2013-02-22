@@ -26,7 +26,7 @@ Scripts run at least once a day
 
 <table>
   <tr>
-    <th>Script name</th><th>Arguments</th><th>At NAS startup</th><th>Hourly</th><th>Comments</th>
+    <th>Script name</th><th>Arguments</th><th>At NAS startup</th><th>Hourly</th><th>Goal</th>
   </tr>
   <tr>
     <td>manageAcpi.sh</td><td>-a 11:50,12:10 -c 22:00,7:00,5 -n 7:00,22:00,3,600,192.168.1.102+192.168.1.103</td><td>X (endless)</td><td></td><td>Make the NAS sleep when it is not in use. Ensure that it does not go to sleep around noon to allow admin tasks</td>
@@ -52,7 +52,7 @@ M=Monday, T=Tuesday, W=Wednesday, T=Thursday, F=Friday, S=Saturday
 
 <table>
   <tr>
-    <th>Script name</th><th>Arguments</th><th>M</th><th>T</th><th>W</th><th>T</th><th>F</th><th>S</th><th>Comments</th>
+    <th>Script name</th><th>Arguments</th><th>M</th><th>T</th><th>W</th><th>T</th><th>F</th><th>S</th><th>Goal</th>
   </tr>
   <tr>
     <td>manageSnapshots.sh</td><td>-n tank</td><td>X</td><td></td><td></td><td></td><td></td><td></td><td>Delete superfluous snapshot in tank</td>
