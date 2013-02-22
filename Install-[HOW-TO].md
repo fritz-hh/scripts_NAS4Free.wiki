@@ -10,7 +10,7 @@
     - You can create the folder in any persistent folder of your NAS (In case you use the embedded version of NAS4Free, the folder should be located on one of your data disks)
     - the easiest solution is to create a sub-folder called "tmp" in your script folder
 - Create a log folder (You can create the folder in any persistent folder of your NAS)
-    - It will contains information, warning and error messages
+    - This folder will contain information, warning and error messages
     - You can create the folder in any persistent folder of your NAS (In case you use the embedded version of NAS4Free, the folder should be located on one of your data disks)
     - the easiest solution is to create a sub-folder called "log" in your script folder
 - Update the config.sh file in order to:
