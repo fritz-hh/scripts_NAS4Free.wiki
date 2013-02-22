@@ -24,19 +24,19 @@ Scripts run at hourly (resp. always in an endless loop)
 
 <table>
   <tr>
-    <th>Script name</th><th>Arguments</th><th>At NAS startup</th><th>Hourly</th><th>Goal</th>
+    <th>Script name</th><th>Arguments</th><th>Hourly</th><th>Goal</th>
   </tr>
   <tr>
-    <td>checkPools.sh</td><td></td><td></td><td>X</td><td>Check the health of the pools</td>
+    <td>checkPools.sh</td><td></td><td>X</td><td>Check the health of the pools</td>
   </tr>
   <tr>
-    <td>checkTemps.sh</td><td>55 40</td><td></td><td>X</td><td>Monitor temperature of CPUs and HDDs</td>
+    <td>checkTemps.sh</td><td>55 40</td><td>X</td><td>Monitor temperature of CPUs and HDDs</td>
   </tr>
   <tr>
-    <td>checkSpace.sh</td><td>-f tank</td><td></td><td>X</td><td>Check remaining disk space in pool tank</td>
+    <td>checkSpace.sh</td><td>-f tank</td><td>X</td><td>Check remaining disk space in pool tank</td>
   </tr>
   <tr>
-    <td>manageSnapshots.sh</td><td>-k tank</td><td></td><td>X</td><td>Create snapshots in tank (superfluous snapshots not deleted to avoid interference with backup script)</td>
+    <td>manageSnapshots.sh</td><td>-k tank</td><td>X</td><td>Create snapshots in tank (superfluous snapshots not deleted to avoid interference with backup script)</td>
   </tr>
 </table>
 
