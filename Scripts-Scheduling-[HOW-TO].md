@@ -14,22 +14,7 @@ This section describes a typical NAS4Free setup on which the scripts can be used
         - 1 ZFS filesystem, called "nas_scripts" (containing the scripts, log folder... Note that the script can also be used in any other filesystem)
     - 1 pool called "tank_backup" and aimed at holding backups of "tank" (This pool does not need to contain any filesystem prior the first script run)
 
-Specific setup requirements for the manageAcpi.sh script:
-
-- NAS with a Motherboard supporting (required for manageACPI.sh)
-    - Wake on LAN from Magic paket
-    - Either:
-        - Sleep (Suspend to RAM - also called ACPI-S3)
-        - Or/And soft-OFF (also called ACPI-S5)
-- Script running outside the NAS in order to wake the NAS according to specific rules:
-    - In order to ensure the NAS is running when administrative task are scheduled (e.g. backup)
-    - If are have a router supporting DD-WRT firmware, you can use the following script your router: https://github.com/fritz-hh/autowake_NAS
-
-Additional information to be considered when seting up manageAcpi.sh
-
-- Devices potentially accessing the NAS: (information needed for manageACPI.sh)
-    - device 1 (e.g. PC) with static IP address: 192.168.1.102
-    - device 2 with static IP address: 192.168.1.103
+Note: There are specific requirements to be able to use the manageAcpi.sh script. See details here: https://github.com/fritz-hh/scripts_NAS4Free/wiki/Sleep---Wake-up-NAS-%5BHOW-TO%5D
 
 Scheduling strategy
 ===================
