@@ -2,7 +2,7 @@
     - It is recommanded NOT to download the latest status of the source code accessible here (https://github.com/fritz-hh/scripts_NAS4Free), but rather the released versions
     - Please only use the stable version in a productive environment. It is recommanded NOT to use the beta versions and release candidates (rc) in a productive environment.
 - Copy the zip (or tar.gz) archive in any folder of your NAS
-    - You can create the folder in any persistent folder of your NAS (In case you use the embedded version of NAS4Free, the folder should be located on one of your data disks)
+    - You can use any persistent folder of your NAS (I.e. in case you use the embedded version of NAS4Free, the folder should be located on one of your data disks)
 - Unzip the archive
 - Make sure that each respective script has the execute flags set 
 - Create a temporary folder
