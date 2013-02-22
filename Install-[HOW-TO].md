@@ -1,4 +1,4 @@
-- Download the release version of the scripts here: https://github.com/fritz-hh/scripts_NAS4Free/tags
+- Download the released version of the scripts here: https://github.com/fritz-hh/scripts_NAS4Free/tags
     - It is recommanded NOT to download the latest status of the source code accessible here (https://github.com/fritz-hh/scripts_NAS4Free), but rather the released versions
     - It is recommanded NOT to use the beta versions and release candidates (rc) in a productive environment
 - Copy the zip (or tar.gz) archive in any folder of your NAS
