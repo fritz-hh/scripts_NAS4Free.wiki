@@ -21,6 +21,10 @@
     - The email address used by the script to send notification
     - The email address of the NAS administration that should receive the notification
 
+## Configure email in NAS4Free
+
+TODO
+
 ## Automated execution of the scripts
 
 Before setting up the periodic tasks, I recommand to run the script at least once from the command line to check that everything works fine.
