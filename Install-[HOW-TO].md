@@ -1,3 +1,5 @@
+## Installation
+
 - Download the released version of the scripts here: https://github.com/fritz-hh/scripts_NAS4Free/tags
     - It is recommanded NOT to download the latest status of the source code accessible here (https://github.com/fritz-hh/scripts_NAS4Free), but rather the released versions
     - Please only use the stable version in a productive environment. It is recommanded NOT to use the beta versions and release candidates (rc) in a productive environment.
@@ -18,6 +20,23 @@
     - Specify the path to the tmp folder
     - The email address used by the script to send notification
     - The email address of the NAS administration that should receive the notification
-- In order to run the scripts automatically on a regular basis, following this tutorial: https://github.com/fritz-hh/scripts_NAS4Free/wiki/Scripts-Scheduling-%5BHOW-TO%5D
-    - Before setting up the periodic tasks, I recommand to run the script at least once from the command line to check that everything works fine.
+
+## Automated execution of the scripts
+
+Before setting up the periodic tasks, I recommand to run the script at least once from the command line to check that everything works fine.
+
+### Case of manageAcpi.sh and acpiStats.sh
+
+Following this tutorial: https://github.com/fritz-hh/scripts_NAS4Free/wiki/Sleep-and-wake-up-NAS-%5BHOW-TO%5D
+
+### Case of reportFromLogs.sh
+
+Following this tutorial: TODO
+
+### Case of any other script
+
+Following this tutorial: https://github.com/fritz-hh/scripts_NAS4Free/wiki/Scripts-Scheduling-%5BHOW-TO%5D
+
+## Enjoy
+
 - That's all. Enjoy the scripts!
