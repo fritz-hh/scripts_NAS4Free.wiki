@@ -4,7 +4,7 @@
 
 - All devices in your network should have static IP addresses (static DHCP is fine too)
 - NAS with a Motherboard supporting:
-    - Wake on LAN (WoL) from Magic paket
+    - Wake on LAN (WoL) from MAGIC PACKET
     - ACPI : (See explanations on ACPI here: http://en.wikipedia.org/wiki/Advanced_Configuration_and_Power_Interface)
         - ACPI S3 (Suspend to RAM) and/or
         - ACPI S5 (soft-OFF)
