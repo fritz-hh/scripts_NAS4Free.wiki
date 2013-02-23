@@ -9,7 +9,7 @@
         - ACPI S3 (Suspend to RAM) and/or
         - ACPI S5 (soft-OFF)
 - Script running outside the NAS in order to wake the NAS according to specific rules:
-    - If you have a router supporting DD-WRT firmware, you can use the following script your router: https://github.com/fritz-hh/autowake_NAS
+    - If you have a router supporting DD-WRT firmware, you can use the following script in your router: https://github.com/fritz-hh/autowake_NAS
     - Alternatively you can wake up your NAS using for example an Android WoL app (e.g. this one: https://play.google.com/store/apps/details?id=jp.xii.relog.pcautowaker&hl=en)
 
 ### How to check if your NAS supports Wake-on-LAN
