@@ -1,6 +1,6 @@
 ## Prerequisites
 
-### Description
+### Requirements
 
 - All devices in your network should have static IP addresses (static DHCP is fine too)
 - NAS with a Motherboard supporting:
@@ -22,15 +22,27 @@ TODO
 
 ## Example
 
+The section only covers an examplary use case.
+
+If your use case is different, you should TAKE TIME TO READ THE HEADER OF THE SCRIPT. 
+It explains in detail how to use the script.
+
+### Usecase
+
 Imagine that:
-- you would like your NAS to sleep if none of your PCs are online
+- you would like your NAS to sleep (S3 - suspend to RAM) if none of your PCs are online
 - you have 2 PCs that may access the NAS (192.168.1.102 and 192.168.1.103)
+- you do not want your NAS to sleep everyday from 11:50 to 12:10, because various administration scripts are scheduled to run at 12:00
+
+### How to configure the manageAcpi.sh
+
+This section will describe how to configure the script so that it takes into account the use case described above.
 
 <table>
   <tr>
     <th>Script name</th><th>Arguments</th><th>At NAS startup</th><th>Hourly</th><th>Goal</th>
   </tr>
   <tr>
-    <td>manageAcpi.sh</td><td>-a 11:50,12:10 -c 22:00,7:00,5 -n 7:00,22:00,3,600,192.168.1.102+192.168.1.103</td><td>X (endless)</td><td></td><td>Make the NAS sleep when it is not in use. Ensure that it does not go to sleep around noon to allow admin tasks</td>
+    <td>manageAcpi.sh</td><td>-a 11:50,12:10 -n 7:00,22:00,3,600,192.168.1.102+192.168.1.103</td><td>X (endless)</td><td></td><td>Make the NAS sleep when it is not in use. Ensure that it does not go to sleep around noon to allow admin tasks</td>
   </tr>
 </table>
