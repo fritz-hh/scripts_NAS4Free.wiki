@@ -1,7 +1,6 @@
 This page is aimed at describing how to schedule the scripts for a typical NAS4Free setup
 
-Setup
-=====
+## Setup
 
 This section describes a typical NAS4Free setup on which the scripts can be used:
 (This is only example. The scripts are pretty versatile and can be used on nearly any setup)
@@ -14,13 +13,9 @@ This section describes a typical NAS4Free setup on which the scripts can be used
         - 1 ZFS filesystem, called "nas_scripts" (containing the scripts, log folder... Note that the script can also be used in any other filesystem)
     - 1 pool called "tank_backup" and aimed at holding backups of "tank" (This pool does not need to contain any filesystem prior the first script run)
 
-Note: There are specific requirements to be able to use the manageAcpi.sh script. See details here: https://github.com/fritz-hh/scripts_NAS4Free/wiki/Sleep---Wake-up-NAS-%5BHOW-TO%5D
+## Scheduling strategy
 
-Scheduling strategy
-===================
-
-Scripts run at hourly (resp. always in an endless loop)
--------------------------------
+### Scripts run at hourly (resp. always in an endless loop)
 
 <table>
   <tr>
@@ -40,8 +35,7 @@ Scripts run at hourly (resp. always in an endless loop)
   </tr>
 </table>
 
-Scripts run once a week
--------------------------------
+### Scripts run once a week
 
 These scripts are aimed at performing administration tasks ...... TODO ......
 
@@ -74,14 +68,13 @@ M=Monday, T=Tuesday, W=Wednesday, T=Thursday, F=Friday, S=Saturday
   </tr>
 </table>
 
-How to create the cron jobs in NAS4Free
-=======================================
+## How to create the cron jobs in NAS4Free
 
 TODO
 
-Extract of NAS4Free config file
-===============================
+## Extract of NAS4Free config file
 
+```xml
        <cron>
           <job>
              <enable/>
@@ -261,3 +254,4 @@ Extract of NAS4Free config file
           </postinit>
           <shutdown/>
        </rc>
+```

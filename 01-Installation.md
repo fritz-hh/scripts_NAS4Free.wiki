@@ -1,7 +1,7 @@
 ## Installation
 
 - Download the released version of the scripts here: [tags](https://github.com/fritz-hh/scripts_NAS4Free/tags)
-    - It is recommanded NOT to download the latest status of the source code accessible here (https://github.com/fritz-hh/scripts_NAS4Free), but rather the released versions
+    - It is recommanded NOT to download the latest status of the source code, but rather the released versions
     - Please only use the stable version in a productive environment. It is recommanded NOT to use the beta versions and release candidates (rc) in a productive environment.
 - Copy the zip (or tar.gz) archive in any folder of your NAS
     - You can use any persistent folder of your NAS (I.e. in case you use the embedded version of NAS4Free, the folder should be located on one of your data disks)
@@ -27,7 +27,7 @@ To allow the script to send notification emails to the NAS administrator, you ne
 
 Therefore fill in the fields in the following section of the NAS4Free web interface: System|Advanced|Email
 
-## Automated execution of the scripts
+## Configure automated execution
 
 Before setting up the periodic tasks, I recommand to run the script at least once from the command line to check that everything works fine.
 
@@ -35,9 +35,9 @@ Before setting up the periodic tasks, I recommand to run the script at least onc
 
 [Tutorial](https://github.com/fritz-hh/scripts_NAS4Free/wiki/02-Setup-Sleep-and-Wake-up)
 
-### Case of any other script
+### Setup NAS for regular for health monitoring, ZFS snapshot and ZFS replication (backup)
 
-[Tutorial](https://github.com/fritz-hh/scripts_NAS4Free/wiki/03-Setup-monitoring-ZFS-snapshots-and-backups)
+[Tutorial](https://github.com/fritz-hh/scripts_NAS4Free/wiki/03-Setup-Monitoring-Snapshots-and-Backups)
 
 ### Setup NAS to send a regular report from the log file (reportFromLogs.sh)
 
