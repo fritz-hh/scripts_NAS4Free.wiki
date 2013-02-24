@@ -53,9 +53,9 @@ _Attention: Do not edit the file under windows with Notepad, Wordpad or similar 
 
 To allow the script to send notification emails to the NAS administrator, you need to configure NAS4Free so that it can send emails using the address specified in the previous section.
 
-![test](https://github.com/fritz-hh/scripts_NAS4Free/wiki/images/Home/Email.PNG)
-
 Therefore fill in the fields in the following section of the NAS4Free web interface: System|Advanced|Email
+
+![test](https://github.com/fritz-hh/scripts_NAS4Free/wiki/images/Home/Email.PNG)
 
 ## Configure NAS4Free for automated execution
 
