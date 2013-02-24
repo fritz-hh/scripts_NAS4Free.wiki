@@ -1,4 +1,5 @@
 This page is aimed at describing how to schedule the scripts for a typical NAS4Free setup
+Depending on your needs, you may only use one sub-set of the scripts.
 
 ## Prerequisites
 
