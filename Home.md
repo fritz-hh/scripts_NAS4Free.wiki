@@ -13,16 +13,16 @@ Before starting to read this wiki, please read the README file here: [README](ht
 ## Installation
 
 - Copy the zip (or tar.gz) archive in any folder of your NAS
-    - You can use any persistent folder of your NAS (I.e. in case you use the embedded version of NAS4Free, the folder should be located on one of your data disks)
+    - You can use any PERSISTENT folder of your NAS (I.e. in case you use the embedded version of NAS4Free, the folder should be located on one of your data disks)
 - Unzip the archive
 - Make sure that each respective script has the execute flags set 
 - Create a temporary folder
     - this folder is used by the scripts to store some temporary file required during processing 
-    - You can create the folder in any persistent folder of your NAS (In case you use the embedded version of NAS4Free, the folder should be located on one of your data disks)
+    - You can create the folder in any PERSISTENT folder of your NAS (In case you use the embedded version of NAS4Free, the folder should be located on one of your data disks)
     - the easiest solution is to create a sub-folder called "tmp" in your script folder
-- Create a log folder (You can create the folder in any persistent folder of your NAS)
+- Create a log folder (You can create the folder in any PERSISTENT folder of your NAS)
     - This folder will contain information, warning and error messages
-    - You can create the folder in any persistent folder of your NAS (In case you use the embedded version of NAS4Free, the folder should be located on one of your data disks)
+    - You can create the folder in any PERSISTENT folder of your NAS (In case you use the embedded version of NAS4Free, the folder should be located on one of your data disks)
     - the easiest solution is to create a sub-folder called "log" in your script folder
 - Update the config.sh file in order to:
     - Specify the path to the log folder
@@ -46,6 +46,8 @@ CFG_MAIL_TO="admin@isp.com"	# Enter the email of the NAS administrator here
 CFG_TMP_FOLDER="./tmp"		# Folder used to write temporary file
 CFG_LOG_FOLDER="./log"		# Folder containing all log files 
 ```
+
+_Attention: Do not edit the file under windows with Notepad, Wordpad or similar tools, it would make the file unusable on NAS4Free as these software use other conventions for line breaks._
 
 ## Configure NAS4Free to allow notification emails
 
