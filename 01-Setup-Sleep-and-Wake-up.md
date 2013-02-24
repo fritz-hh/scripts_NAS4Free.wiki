@@ -46,3 +46,12 @@ This section will describe how to configure the script so that it takes into acc
     <td>manageAcpi.sh</td><td>-a 11:50,12:10 -n 7:00,22:00,3,600,192.168.1.102+192.168.1.103 &</td><td>X (endless)</td><td></td><td>Make the NAS sleep when it is not in use. Ensure that it does not go to sleep around noon to allow admin tasks</td>
   </tr>
 </table>
+
+### Compute week/sleep statistics
+
+  <tr>
+    <th>Script name</th><th>Arguments</th><th>M</th><th>T</th><th>W</th><th>T</th><th>F</th><th>S</th><th>Goal</th>
+  </tr>
+  <tr>
+    <td>acpiStats.sh</td><td>-p 50000,2400,1000</td><td></td><td></td><td></td><td></td><td>X</td><td></td><td>Computes the ACPI statistics for the NAS</td>
+  </tr>
