@@ -1,6 +1,12 @@
 This page is aimed at describing how to schedule the scripts for a typical NAS4Free setup
 
-## Setup
+## Prerequisites
+
+### Requirements
+
+TODO
+
+### Example
 
 This section describes a typical NAS4Free setup on which the scripts can be used:
 (This is only example. The scripts are pretty versatile and can be used on nearly any setup)
@@ -62,9 +68,6 @@ M=Monday, T=Tuesday, W=Wednesday, T=Thursday, F=Friday, S=Saturday
   </tr>
   <tr>
     <td>acpiStats.sh</td><td>-p 50000,2400,1000</td><td></td><td></td><td></td><td></td><td>X</td><td></td><td>Computes the ACPI statistics for the NAS</td>
-  </tr>
-  <tr>
-    <td>reportFromLogs.sh</td><td></td><td></td><td></td><td></td><td></td><td></td><td>X</td><td></td>
   </tr>
 </table>
 
