@@ -30,6 +30,23 @@ Before starting to read this wiki, please read the README file here: [README](ht
     - The email address used by the script to send notification
     - The email address of the NAS administration that should receive the notification
 
+```shell
+# Mail configuration
+################################################
+
+CFG_MAIL_FROM="nas@isp.com"	# Enter the mail address of the NAS here (should be the same address than in NAS GUI: System|Advanced|Email)
+CFG_MAIL_TO="admin@isp.com"	# Enter the email of the NAS administrator here
+
+# Paths to log folder, temp folder...
+#
+# ATTENTION: 	THESE FOLDERS MUST EXIST !!!
+# 		IF THEY DON'T, PLEASE CREATE THEM
+################################################
+
+CFG_TMP_FOLDER="./tmp"		# Folder used to write temporary file
+CFG_LOG_FOLDER="./log"		# Folder containing all log files 
+```
+
 ## Configure NAS4Free to allow notification emails
 
 To allow the script to send notification emails to the NAS administrator, you need to configure NAS4Free so that it can send emails using the address specified in the previous section.
