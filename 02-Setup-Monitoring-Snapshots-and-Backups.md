@@ -76,9 +76,6 @@ M=Monday, T=Tuesday, W=Wednesday, T=Thursday, F=Friday, S=Saturday
   <tr>
     <td>scrubPools.sh</td><td></td><td></td><td></td><td></td><td></td><td>X</td><td></td><td>Scrub the ZFS pools to find inconsistencies</td>
   </tr>
-  <tr>
-    <td>acpiStats.sh</td><td>-p 50000,2400,1000</td><td></td><td></td><td></td><td></td><td>X</td><td></td><td>Computes the ACPI statistics for the NAS</td>
-  </tr>
 </table>
 
 ## How to create the cron jobs in NAS4Free
