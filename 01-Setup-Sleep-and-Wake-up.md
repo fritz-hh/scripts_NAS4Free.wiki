@@ -49,9 +49,11 @@ This section will describe how to configure the script so that it takes into acc
 
 ### Compute week/sleep statistics
 
+<table>
   <tr>
     <th>Script name</th><th>Arguments</th><th>M</th><th>T</th><th>W</th><th>T</th><th>F</th><th>S</th><th>Goal</th>
   </tr>
   <tr>
     <td>acpiStats.sh</td><td>-p 50000,2400,1000</td><td></td><td></td><td></td><td></td><td>X</td><td></td><td>Computes the ACPI statistics for the NAS</td>
   </tr>
+</table>
