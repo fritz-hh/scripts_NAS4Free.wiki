@@ -69,7 +69,7 @@ Before setting up the periodic tasks, I recommand to run the script at least onc
 
 This section provides hints to setup checkTemp.sh, checkSpace.sh, checkPools.sh, scrubPools.sh, manageSnapshots.sh, backupData.sh
 
-[Tutorial](https://github.com/fritz-hh/scripts_NAS4Free/wiki/02-Setup-Monitoring-Snapshots-and-Backups)
+[Tutorial](https://github.com/fritz-hh/scripts_NAS4Free/wiki/02-Setup-Monitoring,-Snapshots-and-Backups)
 
 ### Setup NAS to send a regular report from the log file (reportFromLogs.sh)
 
