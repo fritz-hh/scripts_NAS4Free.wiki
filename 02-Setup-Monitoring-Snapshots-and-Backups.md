@@ -4,7 +4,12 @@ This page is aimed at describing how to schedule the scripts for a typical NAS4F
 
 ### Requirements
 
-TODO
+* checkTemp.sh: Your harddisks should support S.M.A.R.T (see [Wikipedia](http://en.wikipedia.org/wiki/S.M.A.R.T.) )
+* checkSpace.sh: At least one ZFS filesystem
+* checkPools.sh: At least one ZPOOL 
+* scrubPools.sh: At least one ZPOOL
+* manageSnapshots.sh: At least one ZFS filesystem 
+* backupData.sh: At least one source ZFS filesystem and one destination ZFS filesystem located in two different ZPOOLs 
 
 ### Example
 
@@ -20,6 +25,11 @@ This section describes a typical NAS4Free setup on which the scripts can be used
     - 1 pool called "tank_backup" and aimed at holding backups of "tank" (This pool does not need to contain any filesystem prior the first script run)
 
 ## Scheduling strategy
+
+In principle, the scripts can be scheduled as you want.
+There are nevertheless few things to take into account:
+* TODO
+* TODO
 
 ### Scripts run at hourly (resp. always in an endless loop)
 
