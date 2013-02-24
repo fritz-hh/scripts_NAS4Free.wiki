@@ -63,15 +63,15 @@ Before setting up the periodic tasks, I recommand to run the script at least onc
 
 ### Setup NAS to sleep and wake up automatically (manageAcpi.sh and acpiStats.sh)
 
-[Tutorial](https://github.com/fritz-hh/scripts_NAS4Free/wiki/02-Setup-Sleep-and-Wake-up)
+[Tutorial](https://github.com/fritz-hh/scripts_NAS4Free/wiki/01-Setup-Sleep-and-Wake-up)
 
 ### Setup NAS for regular for health monitoring, ZFS snapshot and ZFS replication (backup)
 
-[Tutorial](https://github.com/fritz-hh/scripts_NAS4Free/wiki/03-Setup-Monitoring-Snapshots-and-Backups)
+[Tutorial](https://github.com/fritz-hh/scripts_NAS4Free/wiki/02-Setup-Monitoring-Snapshots-and-Backups)
 
 ### Setup NAS to send a regular report from the log file (reportFromLogs.sh)
 
-[Tutorial](https://github.com/fritz-hh/scripts_NAS4Free/wiki/04-Setup-Report-from-Logs)
+[Tutorial](https://github.com/fritz-hh/scripts_NAS4Free/wiki/03-Setup-Report-from-Logs)
 
 ## Enjoy
 
