@@ -73,6 +73,6 @@ Before setting up the periodic tasks, I recommand to run the script at least onc
 
 [Tutorial](https://github.com/fritz-hh/scripts_NAS4Free/wiki/03-Setup-Report-from-Logs)
 
-## Enjoy
+## Congratulations
 
 - That's all. Enjoy the scripts!
