@@ -2,4 +2,56 @@ Welcome to the scripts_NAS4Free wiki!
 
 This wiki contains some additional information not contained in the README or in the RELEASE_NOTES file.
 
-Pages available in this wiki: https://github.com/fritz-hh/scripts_NAS4Free/wiki/_pages
+Before starting to read this wiki, please read the README file here: [README](https://github.com/fritz-hh/scripts_NAS4Free/blob/master/README.md)
+
+## Download
+
+- Download the released version of the scripts here: [tags](https://github.com/fritz-hh/scripts_NAS4Free/tags)
+    - It is recommanded NOT to download the latest status of the source code, but rather the released versions
+    - Please only use the stable version in a productive environment. It is recommanded NOT to use the beta versions and release candidates (rc) in a productive environment.
+
+## Installation
+
+- Copy the zip (or tar.gz) archive in any folder of your NAS
+    - You can use any persistent folder of your NAS (I.e. in case you use the embedded version of NAS4Free, the folder should be located on one of your data disks)
+- Unzip the archive
+- Make sure that each respective script has the execute flags set 
+- Create a temporary folder
+    - this folder is used by the scripts to store some temporary file required during processing 
+    - You can create the folder in any persistent folder of your NAS (In case you use the embedded version of NAS4Free, the folder should be located on one of your data disks)
+    - the easiest solution is to create a sub-folder called "tmp" in your script folder
+- Create a log folder (You can create the folder in any persistent folder of your NAS)
+    - This folder will contain information, warning and error messages
+    - You can create the folder in any persistent folder of your NAS (In case you use the embedded version of NAS4Free, the folder should be located on one of your data disks)
+    - the easiest solution is to create a sub-folder called "log" in your script folder
+- Update the config.sh file in order to:
+    - Specify the path to the log folder
+    - Specify the path to the tmp folder
+    - The email address used by the script to send notification
+    - The email address of the NAS administration that should receive the notification
+
+## Configure NAS4Free to allow notification emails
+
+To allow the script to send notification emails to the NAS administrator, you need to configure NAS4Free so that it can send emails using the address specified in the previous section.
+
+Therefore fill in the fields in the following section of the NAS4Free web interface: System|Advanced|Email
+
+## Configure NAS4Free for automated execution
+
+Before setting up the periodic tasks, I recommand to run the script at least once from the command line to check that everything works fine.
+
+### Setup NAS to sleep and wake up automatically (manageAcpi.sh and acpiStats.sh)
+
+[Tutorial](https://github.com/fritz-hh/scripts_NAS4Free/wiki/02-Setup-Sleep-and-Wake-up)
+
+### Setup NAS for regular for health monitoring, ZFS snapshot and ZFS replication (backup)
+
+[Tutorial](https://github.com/fritz-hh/scripts_NAS4Free/wiki/03-Setup-Monitoring-Snapshots-and-Backups)
+
+### Setup NAS to send a regular report from the log file (reportFromLogs.sh)
+
+[Tutorial](https://github.com/fritz-hh/scripts_NAS4Free/wiki/04-Setup-Report-from-Logs)
+
+## Enjoy
+
+- That's all. Enjoy the scripts!
