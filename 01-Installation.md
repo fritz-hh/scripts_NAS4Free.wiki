@@ -1,6 +1,6 @@
 ## Installation
 
-- Download the released version of the scripts here: https://github.com/fritz-hh/scripts_NAS4Free/tags
+- Download the released version of the scripts here: [tags](https://github.com/fritz-hh/scripts_NAS4Free/tags)
     - It is recommanded NOT to download the latest status of the source code accessible here (https://github.com/fritz-hh/scripts_NAS4Free), but rather the released versions
     - Please only use the stable version in a productive environment. It is recommanded NOT to use the beta versions and release candidates (rc) in a productive environment.
 - Copy the zip (or tar.gz) archive in any folder of your NAS
@@ -31,17 +31,17 @@ Therefore fill in the fields in the following section of the NAS4Free web interf
 
 Before setting up the periodic tasks, I recommand to run the script at least once from the command line to check that everything works fine.
 
-### Case of manageAcpi.sh and acpiStats.sh
+### Setup NAS to sleep and wake up automatically (manageAcpi.sh and acpiStats.sh)
 
-Following this tutorial: https://github.com/fritz-hh/scripts_NAS4Free/wiki/Sleep-and-wake-up-NAS-%5BHOW-TO%5D
-
-### Case of reportFromLogs.sh
-
-Following this tutorial: TODO
+[Tutorial](https://github.com/fritz-hh/scripts_NAS4Free/wiki/02-Setup-Sleep-and-Wake-up)
 
 ### Case of any other script
 
-Following this tutorial: https://github.com/fritz-hh/scripts_NAS4Free/wiki/Scripts-Scheduling-%5BHOW-TO%5D
+[Tutorial](https://github.com/fritz-hh/scripts_NAS4Free/wiki/03-Setup-monitoring-ZFS-snapshots-and-backups)
+
+### Setup NAS to send a regular report from the log file (reportFromLogs.sh)
+
+[Tutorial](https://github.com/fritz-hh/scripts_NAS4Free/wiki/04-Setup-Report-from-Logs)
 
 ## Enjoy
 
