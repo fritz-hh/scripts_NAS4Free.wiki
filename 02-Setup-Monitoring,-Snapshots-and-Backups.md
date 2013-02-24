@@ -30,7 +30,7 @@ This section describes a typical NAS4Free setup on which the scripts can be used
 
 In principle, the scripts can be scheduled as you want.
 There are nevertheless few things to take into account:
-* TODO
+* Some of the scripts can slow down your system, this is especially the case for: scrubPools.sh and backupData.sh. These scrips should be scheduled when the NAS is less used (e.g. during night, or when you are at work)
 * TODO
 
 ### Scripts run at hourly (resp. always in an endless loop)
