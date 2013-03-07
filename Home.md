@@ -77,4 +77,4 @@ This section provides hints to setup checkTemp.sh, checkSpace.sh, checkPools.sh,
 
 ## Congratulations
 
-- That's all. Enjoy the scripts!
+That's all. Enjoy the scripts!
