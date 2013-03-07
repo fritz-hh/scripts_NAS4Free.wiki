@@ -1,23 +1,20 @@
 THIS IS A DRAFT VERSION TO BE REWORKED AND COMPLETED !!!!
 
 Unfortunately, NAS4Free does not currently include any feature to shutdown / sleep when the server does not need to be accessed. Even if the energy consumption of a running server may be pretty low thanks to the disk spin down feature integrated in NAS4Free, the annual energy cost may still be rather high in some countries.
-Given, your motherboard supports power saving states S3 or S5 (where the energy demand should be less than 2W) and wake on LAN, you may use the manageAcpi.sh script to save additional energy and costs.
 
-The server uses so much less energy as it runs only when it is really needed. On a small sample calculation based on electricity prices in germany, I want to show that it is really worth:
+If your motherboard supports the power saving states S3 or S5 and wake on LAN, you may use the manageAcpi.sh script to save additional energy and costs.
 
-Case A: No sleep mode, the server is running 24 hours a day
+Sample calculation based on electricity prices in germany:
+
+Case A: Without sleep mode (server running 24/7)
 
 This results in a consumption of 365 per year * 24 * 30W = 262,800 Wh = 262.8 kWh.
 In a kWh price of € 0.29 up to an estimated cost of 262.8 kWh * 0.29 € / kWh = 76 €
 
-Case B: Power Save mode, the server will be used 5 hours a day
+Case B: With ´sleep mode (server used 5 hours a day and sleeping 19 hours a day)
 
 This results in a consumption of 365 per year * (5h * 30W +19 h * 1W) = 61,685 Wh = 61.7 kWh.
 In a kWh price of € 0.29 up to an estimated cost of 61.7 kWh * 0.29 € / kWh = 18 €
-
-At this calculation can see already that one year can save about 75% of the energy needs if the server is not being used around the clock. The monthly electricity costs are therefore based on usage less than € 2.
-
-
 
 ## Prerequisites
 
