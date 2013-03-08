@@ -47,18 +47,6 @@ TODO
 
 ## NAS4Free configuration
 
-### Setup Wake on LAN in NAS4Free web interface
-
-First change to Network -> LAN management. In the lower part, you choose at the point of Media 1000BaseSX, in the line duplex selects full-duplex and now the most important point in the line Wake on Lan selects WOL_MAGIC you. Save the changes.
-
-TO BE UPDATED ---------------------
-
-Switch to System -> Advanced. There, select the tab above command script. Here again you choose the blue plus sign represents the value for type post Init and copied the following line in the command text:
-/ Mnt/RAID1Mount/Apps/manageAcpi.sh-p 30-w 30-a-c 11:50,12:10 23:00,7:00,5 n 7:00,23:00,5,10,192.168. 0102 +192.168.0.106 &
-The explanation for this command is in the header of the file manageAcpi.sh. Here again a short summary: First, the path is called to the script, then with the px-time is defined in x seconds between two checks, even if the network devices are online. with wx-time is specified in seconds, that the NAS does not go after waking up in the standby mode. With-a 11:50,12:10 a time (11:50 to 12:10) is set in the NAS does not go into standby mode, eg because expire during that period some automated audits should. With-c 23:00,7:00,5 one time interval is defined in which the NAS always changes to the standby mode, which means 5 at the end that will be changed in the S5 mode, one registered 3 turns the system in the S3 mode, which requires more energy but quickly woke up, I would recommend, however, the S5 mode! The final part of n & 7:00,23:00,5,10,192.168.0.102 +192.168.0.106 describes a time interval, it is checked in which, if one of the devices whose IP addresses behind currently listed on the network is If not then the server goes into standby Mouds. Here, so you need to enter the IP addresses of the computers on the network that are to access the NAS, so must also be a DHCP reservation in the router so that the IP addresses of the PCs do not change the time. Again, the 5 stands again for the S5 state, the 10 means that 10 seconds after the last device has left the network to the NAS enters the S5 mode. Now the settings are applied and the server must be rebooted for this is via System -> Restart possible.
-
-END TO BE UPDATED ------------------------
-
 ### Usecase
 
 This section only covers an examplary use case.
@@ -71,9 +59,17 @@ Imagine that:
 - you have 2 PCs that may access the NAS (192.168.1.102 and 192.168.1.103)
 - you do not want your NAS to sleep everyday from 11:50 to 12:10, because various administration scripts are scheduled to run at 12:00
 
+### Setup Wake on LAN in NAS4Free web interface
+
+First change to Network -> LAN management. In the lower part, you choose at the point of Media 1000BaseSX, in the line duplex selects full-duplex and now the most important point in the line Wake on Lan selects WOL_MAGIC you. Save the changes.
+
 ### How to configure the manageAcpi.sh
 
 This section will describe how to configure the script so that it takes into account the use case described above.
+
+Switch to System -> Advanced. There, select the tab above command script. Here again you choose the blue plus sign represents the value for type post Init and copied the following line in the command text:
+/ Mnt/RAID1Mount/Apps/manageAcpi.sh-p 30-w 30-a-c 11:50,12:10 23:00,7:00,5 n 7:00,23:00,5,10,192.168. 0102 +192.168.0.106 &
+The explanation for this command is in the header of the file manageAcpi.sh. Here again a short summary: First, the path is called to the script, then with the px-time is defined in x seconds between two checks, even if the network devices are online. with wx-time is specified in seconds, that the NAS does not go after waking up in the standby mode. With-a 11:50,12:10 a time (11:50 to 12:10) is set in the NAS does not go into standby mode, eg because expire during that period some automated audits should. With-c 23:00,7:00,5 one time interval is defined in which the NAS always changes to the standby mode, which means 5 at the end that will be changed in the S5 mode, one registered 3 turns the system in the S3 mode, which requires more energy but quickly woke up, I would recommend, however, the S5 mode! The final part of n & 7:00,23:00,5,10,192.168.0.102 +192.168.0.106 describes a time interval, it is checked in which, if one of the devices whose IP addresses behind currently listed on the network is If not then the server goes into standby Mouds. Here, so you need to enter the IP addresses of the computers on the network that are to access the NAS, so must also be a DHCP reservation in the router so that the IP addresses of the PCs do not change the time. Again, the 5 stands again for the S5 state, the 10 means that 10 seconds after the last device has left the network to the NAS enters the S5 mode. Now the settings are applied and the server must be rebooted for this is via System -> Restart possible.
 
 <table>
   <tr>
