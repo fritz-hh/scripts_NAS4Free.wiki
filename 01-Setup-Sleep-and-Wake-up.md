@@ -1,20 +1,28 @@
 THIS IS A DRAFT VERSION TO BE REWORKED AND COMPLETED !!!!
 
-Unfortunately, NAS4Free does not currently include any feature to shutdown / sleep when the server does not need to be accessed. Even if the energy consumption of a running server may be pretty low thanks to the disk spin down feature integrated in NAS4Free, the annual energy cost may still be rather high in some countries.
+Unfortunately, NAS4Free does not currently include any feature to shutdown / sleep when the server does not need to be accessed. Even if the energy consumption of a running server may be lowered thanks to the disk spin down feature integrated in NAS4Free, the annual energy cost may still be rather high in some countries.
 
 If your motherboard supports the power saving states S3 or S5 and wake on LAN, you may use the manageAcpi.sh script to save additional energy and costs.
 
 Sample calculation based on electricity prices in germany:
 
-Case A: Without sleep mode (server running 24/7)
-
-This results in a consumption of 365 per year * 24 * 30W = 262,800 Wh = 262.8 kWh.
-In a kWh price of € 0.29 up to an estimated cost of 262.8 kWh * 0.29 € / kWh = 76 €
-
-Case B: With ´sleep mode (server used 5 hours a day and sleeping 19 hours a day)
-
-This results in a consumption of 365 per year * (5h * 30W +19 h * 1W) = 61,685 Wh = 61.7 kWh.
-In a kWh price of € 0.29 up to an estimated cost of 61.7 kWh * 0.29 € / kWh = 18 €
+<table>
+  <tr>
+    <th></th>
+    <th>Case A: Without sleep mode (server running 24/7)</th>
+    <th>Case B: With ´sleep mode (server used 5 hours a day and sleeping 19 hours a day)</th>
+  </tr>
+  <tr>
+    <th>Consumption</th>
+    <td>365 * 24 * 30W = 262,800 Wh = 262.8 kWh</td>
+    <td>365 * (5h * 30W + 19 h * 1W) = 61,685 Wh = 61.7 kWh</td>
+  </tr>
+  <tr>
+    <th>Price</th>
+    <td>262.8 kWh * 0.29 € / kWh = 76 €</td>
+    <td>61.7 kWh * 0.29 € / kWh = 18 €</td>
+  </tr>
+</table>
 
 ## Prerequisites
 
