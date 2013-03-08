@@ -84,7 +84,7 @@ This section will describe how to configure the script so that it takes into acc
   </tr>
 </table>
 
-### Compute week/sleep statistics
+### Compute weekly sleep statistics
 
 <table>
   <tr>
