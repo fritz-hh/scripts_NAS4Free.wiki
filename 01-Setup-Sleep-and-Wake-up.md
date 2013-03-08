@@ -36,9 +36,6 @@ Sample calculation based on electricity prices in germany:
     - ACPI : (See explanations on ACPI here: http://en.wikipedia.org/wiki/Advanced_Configuration_and_Power_Interface)
         - ACPI S3 (Suspend to RAM) and/or
         - ACPI S5 (soft-OFF)
-- Script running outside the NAS in order to wake the NAS according to specific rules:
-    - If you have a router supporting DD-WRT firmware, you can use the following script in your router: https://github.com/fritz-hh/autowake_NAS
-    - Alternatively you can wake up your NAS using for example an Android WoL app (e.g. this one: https://play.google.com/store/apps/details?id=jp.xii.relog.pcautowaker&hl=en)
 
 ### How to check if your NAS supports Wake-on-LAN
 
@@ -99,6 +96,11 @@ This section will describe how to configure the script so that it takes into acc
 </table>
 
 ## Wake NAS4Free server
+
+
+- Script running outside the NAS in order to wake the NAS according to specific rules:
+    - If you have a router supporting DD-WRT firmware, you can install the following script in your router: https://github.com/fritz-hh/autowake_NAS
+    - Alternatively you can wake up your NAS using for example an Android WoL app (e.g. this one: https://play.google.com/store/apps/details?id=jp.xii.relog.pcautowaker&hl=en)
 
 Now on Windows PC has the possibility to create, start the server again by WOL. For this purpose you need the program WakeUP! which is downloaded. The. Exe file, you simply put in a folder on the PC, eg in C: \ WakeUP. . In this folder you can make a txt file with Notepad and add the following text:
 Wake xx-xx-xx-xx-xx-xx 192.168.0.255
