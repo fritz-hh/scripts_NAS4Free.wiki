@@ -18,7 +18,7 @@ Depending on your needs, you may only use one sub-set of the scripts.
 ### Example
 
 This section describes a typical NAS4Free setup on which the scripts can be used:
-(This is only example. The scripts are pretty versatile and can be used on nearly any setup)
+(This is only an example. The scripts are pretty versatile and can be used on nearly any setup)
 
 - Data storage: 2 ZFS pools:
     - 1 data pool called "tank"
